@@ -1,0 +1,140 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "전체",
+      "icon": "grid",
+      "color": "#6B7280"
+    },
+    {
+      "id": 2,
+      "name": "버스킹",
+      "icon": "mic", 
+      "color": "#8B5CF6"
+    },
+    {
+      "id": 3,
+      "name": "공연",
+      "icon": "music",
+      "color": "#06B6D4"  
+    },
+    {
+      "id": 4,
+      "name": "전시",
+      "icon": "image",
+      "color": "#F59E0B"
+    },
+    {
+      "id": 5,
+      "name": "트레킹",
+      "icon": "mountain",
+      "color": "#10B981"
+    },
+    {
+      "id": 6,
+      "name": "연극",
+      "icon": "theater",
+      "color": "#EF4444"
+    },
+    {
+      "id": 7,
+      "name": "북클럽",
+      "icon": "book",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": 8,
+      "name": "요가",
+      "icon": "user",
+      "color": "#EC4899"
+    },
+    {
+      "id": 9,
+      "name": "플리마켓",
+      "icon": "shopping-bag",
+      "color": "#84CC16"
+    }
+  ],
+  "events": [
+   {
+      "id": 1,
+      "title": "창원 시민공원 버스킹",
+      "category": "busking",
+      "emoji": "🎸",
+      "location": "창원 시민공원",
+      "coordinates": "35.2281, 128.6811",
+      "date": "2025-08-19 19:00-21:00",
+      "description": "어쿠스틱 기타와 보컬의 감성 버스킹 공연"
+    },
+    {
+      "id": 2,
+      "title": "성산아트홀 클래식 콘서트",
+      "category": "concert",
+      "emoji": "🎼",
+      "location": "성산아트홀",
+      "coordinates": "35.2300, 128.6920",
+      "date": "2025-08-20 19:30-21:30",
+      "description": "베토벤 교향곡 9번 '합창' 공연"
+    },
+    {
+      "id": 3,
+      "title": "마산 어시장 야경 사진전",
+      "category": "exhibition",
+      "emoji": "📸",
+      "location": "마산문화원",
+      "coordinates": "35.1978, 128.5645",
+      "date": "2025-08-21 09:00-15:00",
+      "description": "마산 어시장의 아름다운 야경을 담은 사진전"
+    },
+    {
+      "id": 4,
+      "title": "진해 군항제 벚꽃축제",
+      "category": "festival",
+      "emoji": "🎪",
+      "location": "진해 여좌천",
+      "coordinates": "35.1467, 128.7097",
+      "date": "2025-08-22 10:00-18:00",
+      "description": "벚꽃과 함께하는 진해의 대표 축제"
+    },
+    {
+      "id": 5,
+      "title": "창동예술촌 도자기 워크샵",
+      "category": "workshop",
+      "emoji": "🎨",
+      "location": "마산 창동예술촌",
+      "coordinates": "35.1951, 128.5738",
+      "date": "2025-08-23 14:00-17:00",
+      "description": "나만의 도자기를 만들어보는 체험 워크샵"
+    },
+    {
+      "id": 6,
+      "title": "창원 중앙시장 먹거리 투어",
+      "category": "food",
+      "emoji": "🍴",
+      "location": "창원 중앙시장",
+      "coordinates": "35.2210, 128.6795",
+      "date": "2025-08-24 12:00-15:00",
+      "description": "창원 대표 맛집들을 한번에 즐기는 푸드투어"
+    },
+    {
+  "id": 7,
+  "title": "따밥 북토크 - 여행과 문학",
+  "category": "book",
+  "emoji": "📚",
+  "location": "창원 따뜻한밥상",
+   "coordinates": "35.2280, 128.6810",
+  "date": "2025-08-25 15:00-17:00",
+  "description": "작가와 함께하는 여행 에세이 북토크"
+},
+{
+  "id": 8,
+  "title": "진해 우도 자연 트레킹",
+  "category": "trekking", 
+  "emoji": "⛰️",
+  "location": "진해 우도",
+  "coordinates": "35.1420, 128.7180",
+  "date": "2025-08-26 09:00-15:00",
+  "description": "우도 둘레길과 해안 절경 트레킹 코스"
+}
+  ]
+}
